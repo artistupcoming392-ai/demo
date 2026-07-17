@@ -1,0 +1,6 @@
+{
+  "name": "Dhiman Agro Tech Co.",
+  "description": "Engineering Better Agriculture with Smart Grading Solutions: Seed Grading, Gravity Separator, Apple Grading, Conveyors, and Custom Agricultural Processing Machinery.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
